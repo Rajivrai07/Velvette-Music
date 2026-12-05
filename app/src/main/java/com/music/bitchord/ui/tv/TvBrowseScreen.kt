@@ -91,7 +91,7 @@ fun TvBrowseScreen(
             )
             Spacer(Modifier.width(12.dp))
             Text(
-                text = "Velvette Music",
+                text = "VibeSonic",
                 style = MaterialTheme.typography.headlineMedium,
             )
         }
